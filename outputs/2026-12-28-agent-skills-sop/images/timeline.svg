@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="900" height="400" fill="#f6f8fb"/>
+  <text x="48" y="58" font-size="26" font-weight="700" fill="#1e3a5f">2026 年 12 月：技能分发方向钉死的两件事</text>
+  <text x="48" y="86" font-size="14" fill="#64748b">来源：M1 / M2 ｜ 日期与版本号发布前需人工核验</text>
+  <line x1="120" y1="180" x2="780" y2="180" stroke="#94a3b8" stroke-width="3"/>
+  <circle cx="220" cy="180" r="11" fill="#2563eb"/>
+  <circle cx="640" cy="180" r="11" fill="#d97706"/>
+  <rect x="48" y="118" width="180" height="38" rx="8" fill="#2563eb"/>
+  <text x="138" y="143" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">12 月 7 日</text>
+  <rect x="48" y="210" width="330" height="130" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="68" y="242" font-size="17" font-weight="700" fill="#1e3a5f">Interoperable Context 倡议</text>
+  <text x="68" y="272" font-size="14" fill="#334155">OpenAI、英伟达、微软、Notion 等共同推动</text>
+  <text x="68" y="298" font-size="14" fill="#334155">提到 Agent Skills、MCP、AGENTS.md、</text>
+  <text x="68" y="322" font-size="14" fill="#334155">Agent Plugins 四项已有技术或标准</text>
+  <rect x="530" y="118" width="210" height="38" rx="8" fill="#d97706"/>
+  <text x="635" y="143" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">12 月 17–18 日</text>
+  <rect x="500" y="210" width="350" height="130" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="520" y="242" font-size="17" font-weight="700" fill="#1e3a5f">编码 Agent 工具链集中更新</text>
+  <text x="520" y="272" font-size="14" fill="#334155">Claude Code v2.1.353 让 MCP Skills 正式可用</text>
+  <text x="520" y="298" font-size="14" fill="#334155">技能包可挂到 MCP 通道供本地 Agent 调用</text>
+  <text x="520" y="322" font-size="14" fill="#b45309">注：版本号以官方更新日志为准</text>
+  <text x="48" y="378" font-size="13" fill="#64748b">结论：技能分发的门槛下降，一个技能包挂到多个 Agent 上正在成为通例</text>
+</svg>

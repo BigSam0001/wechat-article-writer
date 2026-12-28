@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="'Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="900" height="520" fill="#f6f8fb"/>
+  <text x="48" y="56" font-size="26" font-weight="700" fill="#1e3a5f">样板：wechat-article-writer 目录包与两个人工门</text>
+  <text x="48" y="84" font-size="14" fill="#64748b">取自本仓库现状 ｜ Skill 级，无发布权限</text>
+
+  <rect x="48" y="112" width="440" height="360" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="72" y="146" font-size="17" font-weight="700" fill="#1e3a5f">wechat-article-writer/</text>
+  <g font-size="14" fill="#334155">
+    <text x="92" y="182">SKILL.md</text><text x="300" y="182" fill="#2563eb">触发契约 / 变量 / 约束</text>
+    <text x="92" y="214">references/</text><text x="300" y="214" fill="#64748b">语气与事实溯源规则</text>
+    <text x="92" y="246">templates/</text><text x="300" y="246" fill="#64748b">输出模板</text>
+    <text x="92" y="278">examples/</text><text x="300" y="278" fill="#64748b">正例与边界例</text>
+    <text x="92" y="310">scripts/check_article.py</text><text x="300" y="310" fill="#15803d">确定性校验器</text>
+    <text x="92" y="342">evals/cases.jsonl</text><text x="300" y="342" fill="#64748b">评测集</text>
+    <text x="92" y="374">docs/ · outputs/</text><text x="300" y="374" fill="#64748b">流程文档 / 成片归档</text>
+  </g>
+  <line x1="72" y1="398" x2="464" y2="398" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="72" y="428" font-size="13" fill="#64748b">校验器输出 HIGH / WARN / INFO 三级报告</text>
+  <text x="72" y="452" font-size="13" fill="#64748b">脚本判格式，人判事实，两者分开</text>
+
+  <rect x="528" y="112" width="324" height="156" rx="12" fill="#e8f1ff" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="564" cy="148" r="16" fill="#2563eb"/>
+  <text x="564" y="154" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="594" y="154" font-size="18" font-weight="700" fill="#1e3a5f">人工门 · 大纲确认</text>
+  <text x="552" y="194" font-size="14" fill="#334155">生成 3 个标题备选与结构大纲后</text>
+  <text x="552" y="220" font-size="14" fill="#334155">必须等人确认，才继续写正文</text>
+  <text x="552" y="246" font-size="13" fill="#1d4ed8">输入缺失先提问，不编造素材</text>
+
+  <rect x="528" y="292" width="324" height="180" rx="12" fill="#fff4e6" stroke="#d97706" stroke-width="2"/>
+  <circle cx="564" cy="328" r="16" fill="#d97706"/>
+  <text x="564" y="334" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="594" y="334" font-size="18" font-weight="700" fill="#1e3a5f">人工门 · 成稿复核</text>
+  <text x="552" y="374" font-size="14" fill="#334155">校验 HIGH = 0 后仍须人工核对</text>
+  <text x="552" y="400" font-size="14" fill="#334155">事实、语气与合规，才算可交付</text>
+  <text x="552" y="428" font-size="13" fill="#b45309">本 skill 无发布权限，不代发</text>
+  <text x="552" y="452" font-size="13" fill="#64748b">成片归档到 outputs/YYYY-MM-DD-&lt;短名&gt;/</text>
+</svg>
