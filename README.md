@@ -25,8 +25,23 @@ wechat-article-writer/
   examples/cases.md            # 正例 + 边界例（素材不足）
   scripts/check_article.py     # 确定性校验器（标准库，零依赖）
   evals/cases.jsonl            # 评测集
-  .github/workflows/ci.yml     # GitHub Actions 自动校验
+  docs/                        # 方法论、方案骨架、提问规范、复现指南、流程
+  outputs/                     # 成片归档（每篇独立目录）
+  .github/workflows/ci.yml     # GitHub Actions 自动校验（可选，未上线）
 ```
+
+## 文档导航
+
+| 文档 | 用途 |
+|---|---|
+| `docs/methodology.md` | prompts.chat 互动书大纲与本项目逐条映射 |
+| `docs/proposal-outline.md` | Prompts 工程体系建设方案骨架与验收口径写法 |
+| `docs/task-prompting-guide.md` | 给 AI 下工程任务的提问规范与对照模板 |
+| `docs/workflow.md` | 五步写作流程、loop contract、渐进式披露 |
+| `docs/reproduce.md` | 给同事的 15 分钟复现指南 |
+| `outputs/README.md` | 成片归档规范与脱敏要求 |
+
+**内部材料隔离**：涉及内部需求原文、截图、预算与未公开项目名的资料放本地 `internal/`（已加入 `.gitignore`），不进入公开仓库。
 
 ## 快速开始
 
