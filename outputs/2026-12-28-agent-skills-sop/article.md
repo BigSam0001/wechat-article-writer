@@ -10,6 +10,8 @@
 
 ## 正文
 
+![封面：散落提示词组织为模块化技能包](images/agent-skills-cover.png)
+
 ### 一、从「攒提示词」到「打包方法」
 
 前两年，提示词工程的重心是怎么把话说得更巧：设定角色、给示例、拆步骤。
@@ -32,6 +34,8 @@
 
 两件事指向同一趋势：技能分发的门槛在下降，一个技能包挂到多个 Agent 上正在成为通例。
 
+![2026 年 12 月技能分发时间线](images/timeline.svg)
+
 ### 三、Skill 值钱的地方，不是它更长
 
 很多人把 Skill 理解成「更长的系统提示词」。这恰恰搞反了。
@@ -48,6 +52,8 @@
 
 还要分清 Skill 与 MCP：Skill 装的是流程与规范，告诉 Agent 怎么做事；MCP 解决的是连接外部工具与数据，让 Agent 能动手。
 
+![渐进式披露三层加载模型](images/progressive-disclosure.svg)
+
 ### 四、一个能验收的最小样板
 
 光讲概念没用。看一个已经跑通的例子：`wechat-article-writer`，一个微信公众号文章写作技能包（本仓库自有资产）。
@@ -59,6 +65,8 @@
 校验器输出 HIGH / WARN / INFO 三级报告，能拦住未解决占位符、营销套话、超长段落与缺失章节。
 
 脚本判格式，人判事实。两者分开，才谈得上可验收：给定真实选题与素材，事实错误为零、确定性校验无高危项、人工改稿可控。
+
+![样板目录包结构与两个人工门](images/sample-structure.svg)
 
 ### 五、边界，以及你现在该做什么
 
@@ -76,16 +84,16 @@
 
 第三，明确人工审批门和权限边界，尤其在涉及外发、发布、修改线上数据时，别把审批权交给模型。
 
-## 配图建议
+## 配图清单
 
-配图文件已生成于 `images/`，与正文对应，选用前请人工确认。
+以下图片已内嵌于正文对应位置，选用前请人工确认。
 
 | 位置 | 图片用途 | 文件 |
 |---|---|---|
-| 封面 | 主题锚点：散落片段组织成模块化目录包 | `images/agent-skills-cover.png` |
-| 正文 2 | 趋势时间线：倡议与工具链更新两条节点 | `images/timeline.svg` |
-| 正文 3 | 三层加载模型：L1 元数据 / L2 `SKILL.md` / L3 资源 | `images/progressive-disclosure.svg` |
-| 正文 4 | 样板目录包结构与两个人工门 | `images/sample-structure.svg` |
+| 正文开头 | 主题锚点：散落片段组织成模块化目录包 | [agent-skills-cover.png](images/agent-skills-cover.png) |
+| 正文 2 | 趋势时间线：倡议与工具链更新两条节点 | [timeline.svg](images/timeline.svg) |
+| 正文 3 | 三层加载模型：L1 元数据 / L2 `SKILL.md` / L3 资源 | [progressive-disclosure.svg](images/progressive-disclosure.svg) |
+| 正文 4 | 样板目录包结构与两个人工门 | [sample-structure.svg](images/sample-structure.svg) |
 
 ## 自检表
 
