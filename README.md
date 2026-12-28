@@ -2,6 +2,8 @@
 
 ![散落提示词组织为模块化技能包](outputs/2026-12-28-agent-skills-sop/images/agent-skills-cover.png)
 
+**先看：[START_HERE.md](START_HERE.md)（实例 + 操作手册直达入口）**
+
 基于 [prompts.chat](https://github.com/f/prompts.chat) 互动书方法论构建的微信公众号文章写作 Skill 包。
 
 不是「一条提示词」，而是一个可复用、可校验、可评测的工程资产目录：触发契约 + 品牌规范 + 输出模板 + 示例 + 确定性校验脚本 + 评测集 + CI。
